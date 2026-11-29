@@ -1,0 +1,6 @@
+{
+  "name": "EffectVibes",
+  "description": "Real 4K AI Video Effects Studio powered by Google Veo 3.1",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
